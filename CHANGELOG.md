@@ -1,5 +1,11 @@
 # Historial de actualizaciones
 
+## 1.3.0 — 26/11/2026
+
+- [Ejecución Lean con ChatGPT y GitHub](ACTUALIZACION_2026-11-26_EJECUCION_LEAN.md): lanzador natural, seis elementos de una unidad, entrada breve, seguridad y verificación de producto.
+- Diferencia entre configuración, lectura, activación solicitada y producción horaria genuina; no se acredita eficacia autónoma por una prueba manual.
+- No se añade infraestructura ni instalación automática. Adopción voluntaria y revisión de permisos en cada proyecto.
+
 ## 1.2.0 — 13/11/2026
 
 **Tipo:** mecanismo permanente y optativo de mejora continua, sin intervención en cuentas de terceros.
