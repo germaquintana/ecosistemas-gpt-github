@@ -1,5 +1,10 @@
 # Historial de actualizaciones
 
+## 1.4.0 — 01/12/2026
+
+- [Mapa de trabajo por niveles](docs/04-gestion-proyectos.md#actualización-14--de-la-cartera-al-mapa-de-trabajo), prioridades y dependencias sobre tareas existentes.
+- Clasificación de próximas acciones y verificación de resultados de trabajo programado, con un ejemplo ficticio de adopción.
+
 ## 1.3.0 — 26/11/2026
 
 - [Ejecución Lean con ChatGPT y GitHub](ACTUALIZACION_2026-11-26_EJECUCION_LEAN.md): lanzador natural, seis elementos de una unidad, entrada breve, seguridad y verificación de producto.

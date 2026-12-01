@@ -2,9 +2,13 @@
 
 **Aprende a organizar proyectos con un asistente de IA, GitHub y herramientas complementarias, de forma segura, verificable y adaptable.**
 
-> Guía educativa de adopción voluntaria, versión 1.3 (actualización 26-11-2026). **Leer esta página no instala nada, no conecta cuentas ni concede permisos.** No es una política oficial de una institución, de OpenAI ni de GitHub.
+> Guía educativa de adopción voluntaria, versión 1.4 (actualización 01-12-2026). **Leer esta página no instala nada, no conecta cuentas ni concede permisos.** No es una política oficial de una institución, de OpenAI ni de GitHub.
 
-## Nueva versión 1.3 — 26/11/2026: tareas programadas como conversaciones de trabajo
+## Versión 1.4 — 01/12/2026: mapa de trabajo y prioridades
+
+[De la cartera al mapa de trabajo](docs/04-gestion-proyectos.md#actualización-14--de-la-cartera-al-mapa-de-trabajo): coordina tareas por dependencia, distingue preparación privada de actuación humana y verifica resultados antes de contar avance. Incluye un ejemplo ficticio y una prueba de adopción para cada equipo.
+
+## Versión 1.3 — 26/11/2026: tareas programadas como conversaciones de trabajo
 
 [Guía de ejecución Lean](ACTUALIZACION_2026-11-26_EJECUCION_LEAN.md): una instrucción natural, una fuente de tareas, una unidad material y verificación del resultado. No requiere infraestructura adicional para el patrón conversacional. Se distingue activación solicitada con producto real de producción horaria aún por acreditar. Incluye un prompt genérico copiable y una prueba de aceptación. Adopción voluntaria, sin copiar cuentas ni permisos del autor.
 
