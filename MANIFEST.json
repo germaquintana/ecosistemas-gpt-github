@@ -1,8 +1,8 @@
 {
   "title": "Ecosistemas GPT + GitHub + herramientas complementarias",
   "repository": "germaquintana/ecosistemas-gpt-github",
-  "version": "1.4.0",
-  "updated_chile": "2026-12-01",
+  "version": "1.5.0",
+  "updated_chile": "2026-12-03",
   "language": "es-CL",
   "status": "publicado_documentacion_educativa",
   "landing_page": "README.md",
@@ -17,5 +17,6 @@
   "permissions_granted_by_link": false,
   "private_project_contents_included": false,
   "requires_owner_review_of_contributions": true,
-  "disclaimer": "Biblioteca pedagógica; no constituye política institucional ni conexión técnica activa."
+  "disclaimer": "Biblioteca pedagógica; no constituye política institucional ni conexión técnica activa.",
+  "guided_start": "INICIAR_MI_ASISTENTE.md"
 }

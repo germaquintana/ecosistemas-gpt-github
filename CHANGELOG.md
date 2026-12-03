@@ -1,5 +1,10 @@
 # Historial de actualizaciones
 
+## 1.5.0 — 03/12/2026
+
+- [Inicio guiado del asistente personal y profesional](INICIAR_MI_ASISTENTE.md) para realizar una primera práctica en una cuenta propia.
+- Incluye mensajes de arranque y reanudación, opción manual y seguimiento a 7, 14 y 30 días.
+
 ## 1.4.0 — 01/12/2026
 
 - [Mapa de trabajo por niveles](docs/04-gestion-proyectos.md#actualización-14--de-la-cartera-al-mapa-de-trabajo), prioridades y dependencias sobre tareas existentes.

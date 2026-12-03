@@ -2,7 +2,11 @@
 
 Este repositorio público permite **aprender** o **implementar** un ecosistema personal GPT + GitHub. Compartirlo no crea cuentas, instala asistentes ni conecta aplicaciones.
 
-## Opción recomendada: que lo implemente desde su ChatGPT
+## Al cierre de una sesión de formación
+
+Comparte [**Iniciar mi asistente personal y profesional**](INICIAR_MI_ASISTENTE.md). La persona elige una tarea, guarda su primer resultado en su espacio y prueba que puede retomarlo en una conversación nueva. La propia guía incluye el mensaje de inicio y una opción manual si su asistente carece de acceso a GitHub.
+
+## Si quiere implementar el sistema completo desde su ChatGPT
 
 Envíale este mensaje (por WhatsApp, correo o cualquier medio; no se envía automáticamente):
 

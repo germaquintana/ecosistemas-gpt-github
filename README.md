@@ -2,7 +2,11 @@
 
 **Aprende a organizar proyectos con un asistente de IA, GitHub y herramientas complementarias, de forma segura, verificable y adaptable.**
 
-> Guía educativa de adopción voluntaria, versión 1.4 (actualización 01-12-2026). **Leer esta página no instala nada, no conecta cuentas ni concede permisos.** No es una política oficial de una institución, de OpenAI ni de GitHub.
+> Guía educativa de adopción voluntaria, versión 1.5 (actualización 03-12-2026). **Leer esta página no instala nada, no conecta cuentas ni concede permisos.** No es una política oficial de una institución, de OpenAI ni de GitHub.
+
+## Empieza tu primer proyecto con un asistente
+
+[**Iniciar mi asistente personal y profesional**](INICIAR_MI_ASISTENTE.md) reúne la primera tarea, el mensaje para copiar y la prueba de reanudación. Es el enlace para entregar al cierre de una sesión.
 
 ## Versión 1.4 — 01/12/2026: mapa de trabajo y prioridades
 
