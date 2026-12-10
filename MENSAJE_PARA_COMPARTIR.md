@@ -2,7 +2,7 @@
 
 Envía este mensaje por WhatsApp o correo:
 
-> Hola! Te comparto un manual para crear tu propio asistente de trabajo con ChatGPT. Copia este enlace en tu ChatGPT y dile: «Ayúdame a montar mi propio sistema de trabajo siguiendo este manual». Te irá guiando paso a paso, sin que tengas que saber programar.
+> Hola! Te comparto un manual para crear tu propio asistente de trabajo con ChatGPT. Copia este enlace en tu ChatGPT y dile: «Ayúdame a montar mi propio sistema de trabajo siguiendo este manual». Te irá guiando paso a paso para organizar proyectos, actividades y tareas, y probar automatizaciones sin que tengas que saber programar. La experiencia se ha probado con ChatGPT Plus; otros planes no se han probado.
 >
 > https://github.com/germaquintana/ecosistemas-gpt-github/blob/main/EMPEZAR.md
 

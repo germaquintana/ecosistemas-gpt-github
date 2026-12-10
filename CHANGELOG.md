@@ -1,5 +1,11 @@
 # Historial de actualizaciones
 
+## 1.8.0 — 10/12/2026
+
+- [Manual visual de inicio](EMPEZAR.md): mapa de proyectos, actividades y tareas humanas o automatizables; ejemplo ficticio con gráfico de avance y esquemas del ecosistema, conexiones y recorrido.
+- Explicación de plugins opcionales y límites de permisos. Experiencia probada con ChatGPT Plus; otros planes/cuentas no validados.
+- Conserva el enlace único y el acompañamiento de una pregunta por vez. Sin cambios a la configuración técnica, licencias ni ejecutores.
+
 ## 1.7.0 — 10/12/2026
 
 - [Manual de inicio](EMPEZAR.md): una entrada principal para recibir por WhatsApp/correo y pegar en ChatGPT, con cinco pasos cotidianos e instrucciones pedagógicas para el asistente.

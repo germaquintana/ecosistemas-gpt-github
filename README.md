@@ -2,13 +2,19 @@
 
 **Aprende a organizar proyectos con un asistente de IA, GitHub y herramientas complementarias, de forma segura, verificable y adaptable.**
 
-> Guía educativa de adopción voluntaria, versión 1.7 (actualización 10-12-2026). **Leer esta página no instala nada, no conecta cuentas ni concede permisos.** No es una política oficial de una institución, de OpenAI ni de GitHub.
+> Guía educativa de adopción voluntaria, versión 1.8 (actualización 10-12-2026). **Leer esta página no instala nada, no conecta cuentas ni concede permisos.** No es una política oficial de una institución, de OpenAI ni de GitHub.
 
 ## ¿Te llegó este enlace? Empieza aquí
 
 [**Crea tu propio asistente de trabajo — manual de inicio**](EMPEZAR.md)
 
 Pega el enlace del manual en tu ChatGPT y dile: «Ayúdame a montar mi propio sistema de trabajo siguiendo este manual». Te acompañará desde tu primera tarea hasta una automatización comprobada, paso a paso. No necesitas saber programar ni leer todas las guías. Tú autorizas cada cambio.
+
+### Qué puedes hacer con tu asistente
+
+Organizar proyectos, actividades y tareas; separar lo humano de lo automatizable; recuperar avances entre conversaciones y preparar documentos, tablas e indicadores. El [manual visual](EMPEZAR.md) presenta el mapa de trabajo, un gráfico de avance ficticio y cómo conectar GitHub, Drive, Gmail, Calendar y Trello de forma opcional.
+
+**Experiencia probada con ChatGPT Plus.** Otros planes y cuentas no se han probado. Cada usuario verifica sus capacidades y permisos; no hay instalación automática.
 
 ## Versión 1.6 — referencia técnica: producción autónoma verificable
 

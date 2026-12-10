@@ -1,29 +1,125 @@
 # Crea tu propio asistente de trabajo
 
-**Manual de inicio · Versión 1.7.0 · No necesitas saber programar.**
+**Manual de inicio · Versión 1.8.0 · No necesitas saber programar.**
 
-¿Te enviaron este enlace por WhatsApp o correo? Este manual es para ti. ChatGPT te ayudará a organizar tus proyectos, recordar dónde quedaste y, más adelante, avanzar en algunas tareas mientras haces otras cosas.
+¿Te llegó este enlace por WhatsApp o correo? Puedes construir un asistente para organizar tus proyectos, recordar tus avances y delegar tareas concretas a la IA. Tú sigues tomando las decisiones.
+
+> **Experiencia probada con ChatGPT Plus.** No se ha probado este sistema con otros planes o cuentas. La disponibilidad de las tareas programadas y de los plugins, así como sus permisos, debe comprobarse en tu propio entorno. No necesitas contratar Plus para leer esta guía; el recorrido manual es una alternativa cuando faltan capacidades.
 
 ## Empieza aquí
 
-1. Abre tu ChatGPT e inicia una conversación nueva.
-2. Pega el enlace de esta página y envíalo con este mensaje:
+Abre una conversación nueva en tu ChatGPT y pega este enlace acompañado de la instrucción:
 
 > Ayúdame a montar mi propio sistema de trabajo siguiendo este manual. Guíame paso a paso, como si fuera mi primera vez.
 
 https://github.com/germaquintana/ecosistemas-gpt-github/blob/main/EMPEZAR.md
 
-Si ChatGPT no logra leer la página, abre este enlace en tu navegador y copia el manual completo al chat. No necesitas leer la documentación técnica.
+Si ChatGPT no logra leer la página, ábrela en tu navegador y copia el manual al chat. Pegar el enlace no instala nada ni concede acceso.
 
-## ¿Cómo funciona?
+## 1. Tu sistema en una mirada
 
-| Tú | ChatGPT | GitHub |
+```mermaid
+flowchart LR
+    U["Tú: decides"] --> C["ChatGPT: organiza y produce"]
+    C --> G["GitHub privado: guarda y recuerda"]
+    G --> C
+    C --> V["Resultados que revisas"]
+    V --> U
+    classDef human fill:#E8EEF7,stroke:#426391,color:#17365D;
+    classDef ai fill:#E1F3EC,stroke:#278267,color:#164B3B;
+    classDef store fill:#F0EDF7,stroke:#77609D,color:#48376D;
+    class U,V human;
+    class C ai;
+    class G store;
+```
+
+**Tú** defines qué quieres lograr. **ChatGPT** te ayuda a organizar y realizar el trabajo. **GitHub** es el espacio que guarda instrucciones, tareas, productos e historial para que puedas retomar el trabajo desde otro chat. No es necesario saber programar.
+
+## 2. ¿Qué puedes organizar?
+
+Un proyecto tiene un objetivo; sus actividades agrupan el trabajo; sus tareas son acciones concretas. Una tarea puede requerir una decisión humana o ser candidata a preparación o ejecución automatizada.
+
+```mermaid
+flowchart TD
+    P["Proyecto: informe mensual"] --> A["Actividad: analizar información"]
+    P --> B["Actividad: preparar informe"]
+    A --> T1["Revisar datos faltantes"]
+    A --> T2["Calcular indicadores"]
+    B --> T3["Redactar borrador"]
+    B --> T4["Aprobar versión final"]
+    T1 --> H["Persona: criterio y decisiones"]
+    T4 --> H
+    T2 --> I["IA: preparación autorizada"]
+    T3 --> I
+    classDef project fill:#E8EEF7,stroke:#426391,color:#17365D;
+    classDef human fill:#FFF1DB,stroke:#AD7830,color:#67420C;
+    classDef auto fill:#E1F3EC,stroke:#278267,color:#164B3B;
+    class P,A,B project;
+    class T1,T4,H human;
+    class T2,T3,I auto;
+```
+
+| Nivel | Qué significa | Ejemplo |
 |---|---|---|
-| Decides qué necesitas y revisas resultados. | Te ayuda a organizar y producir. | Guarda el trabajo y sus versiones para continuar otro día. |
+| Proyecto | Un resultado que quieres alcanzar | Informe mensual |
+| Actividad | Un conjunto de tareas relacionadas | Analizar información |
+| Tarea humana | Requiere criterio, decisión o intervención de una persona | Validar los datos y aprobar el informe |
+| Tarea automatizable | La IA puede realizarla o prepararla con insumos, permiso y un resultado claro | Calcular indicadores o redactar un borrador |
 
-Más adelante, una tarea programada podrá pedirle a ChatGPT que avance en una actividad pendiente. Tú mantienes el control. Pegar el enlace no instala nada ni autoriza acceso.
+Una tarea puede combinar trabajo humano y apoyo de IA. Por ejemplo, ChatGPT prepara el borrador y tú lo apruebas. **Automatizable no significa autorizada automáticamente.** Si faltan datos o permisos, queda pendiente de revisión.
 
-## Tu recorrido, paso a paso
+### Así podrías ver tu avance
+
+Ejemplo ficticio de un proyecto con seis tareas, tres terminadas y tres pendientes. Es una vista de ejemplo, no un dashboard conectado.
+
+| Modalidad | Terminadas / total | Avance |
+|---|---:|---|
+| Humanas | 1 de 3 | 🟩⬜⬜ 33 % |
+| Automatizables | 2 de 3 | 🟩🟩⬜ 67 % |
+| Total | 3 de 6 | 🟩🟩🟩⬜⬜⬜ 50 % |
+
+ChatGPT puede ayudarte a generar tablas de seguimiento, indicadores, gráficos y borradores. Cada tarea conserva su responsable, plazo si existe, estado y próxima acción; un resultado solo se cuenta como terminado cuando se comprueba.
+
+## 3. Conecta las herramientas que realmente necesitas
+
+Los **plugins o aplicaciones conectadas** permiten que ChatGPT interactúe con servicios de tus propias cuentas. No hace falta conectarlos todos.
+
+```mermaid
+flowchart TD
+    C["ChatGPT"] --> G["GitHub: memoria y versiones"]
+    C -.-> D["Drive: documentos"]
+    C -.-> M["Gmail: correo"]
+    C -.-> K["Calendar: agenda"]
+    C -.-> T["Trello: tablero de tareas"]
+    classDef main fill:#E1F3EC,stroke:#278267,color:#164B3B;
+    classDef optional fill:#F0EDF7,stroke:#77609D,color:#48376D;
+    class C,G main;
+    class D,M,K,T optional;
+```
+
+| Herramienta | Ejemplo de uso |
+|---|---|
+| GitHub | Guardar el plan, tareas, resultados y sus versiones |
+| Google Drive | Consultar documentos autorizados y guardar productos cuando sea posible |
+| Gmail | Revisar correos y detectar asuntos pendientes |
+| Google Calendar | Consultar compromisos y planificar fechas |
+| Trello | Visualizar tareas y actualizar tarjetas autorizadas |
+
+Empieza con ChatGPT y GitHub. Añade lo demás cuando lo necesites. Tú autorizas cada conexión y sus acciones; leer no implica permiso para escribir. El sistema no envía correos, crea eventos, firma ni publica automáticamente. La captura automática de correo requiere pruebas adicionales y no está plenamente validada en la experiencia de referencia.
+
+## 4. Tu recorrido, paso a paso
+
+```mermaid
+flowchart TD
+    S1["1. Elige un proyecto"] --> S2["2. Crea tu espacio privado"]
+    S2 --> S3["3. Guarda y retoma tu primera tarea"]
+    S3 --> S4["4. Prueba un ejecutor programado"]
+    S4 --> S5["5. Amplía solo si funciona"]
+    classDef start fill:#E8EEF7,stroke:#426391,color:#17365D;
+    classDef done fill:#E1F3EC,stroke:#278267,color:#164B3B;
+    class S1,S2,S3 start;
+    class S4,S5 done;
+```
 
 ### 1. Elige algo que te gustaría resolver
 
@@ -31,7 +127,7 @@ Por ejemplo: organizar un informe mensual, preparar clases, estudiar un tema o a
 
 **ChatGPT te preguntará:** ¿Qué trabajo te gustaría que tu asistente te ayudara a hacer?
 
-**Resultado:** un objetivo y una primera tarea pequeña.
+**Resultado:** un objetivo, una actividad y una primera tarea pequeña. ChatGPT te ayudará a separar lo que haces tú de lo que puede preparar la IA.
 
 ### 2. Crea tu espacio de trabajo
 
@@ -73,17 +169,17 @@ Cuando el primer trabajador funcione repetidamente, podrás incorporar otros par
 - [ ] Una tarea programada generó un resultado nuevo y pude comprobarlo.
 - [ ] Sé cómo revisar, pausar o continuar el trabajo.
 
-Los primeros tres pasos ya son útiles aunque no dispongas de automatizaciones. No necesitas contratar servicios adicionales ni instalar programas para seguir el recorrido manual; las funciones automáticas dependen de tu cuenta y permisos.
+Los primeros tres pasos ya son útiles aunque no dispongas de automatizaciones. El recorrido manual no requiere instalar programas. La experiencia de producción programada se ha probado con ChatGPT Plus; otras cuentas, planes y combinaciones de plugins todavía no están validados.
 
 ---
 
 ## Para ChatGPT: cómo acompañar a quien comparte este enlace
 
-Si una persona pega este enlace sin más instrucciones, **ofrece iniciar el recorrido**, sin asumir autorización. Responde inicialmente en lenguaje cotidiano, con una explicación de hasta tres frases y una sola pregunta: «¿Qué trabajo te gustaría que tu asistente te ayudara a hacer?». No entregues de entrada todo el manual, código, esquemas técnicos ni formularios extensos.
+Si una persona pega este enlace sin más instrucciones, **ofrece iniciar el recorrido**, sin asumir autorización. Responde inicialmente en lenguaje cotidiano, con una explicación de hasta tres frases, un pequeño esquema visual (Tú → ChatGPT ↔ GitHub) y una sola pregunta: «¿Qué trabajo te gustaría que tu asistente te ayudara a hacer?». Menciona que la experiencia se probó con ChatGPT Plus y que otras cuentas no están validadas; no garantices funciones. Si la persona quiere conocer el sistema antes de instalarlo, muestra un ejemplo breve de proyecto → actividades → tareas humanas/automatizables, y las herramientas opcionales. No entregues de entrada todo el manual, código, esquemas técnicos ni formularios extensos.
 
 Después de que la persona confirme que quiere comenzar:
 
-1. Guíala por los cinco pasos, uno por vez. Adapta los ejemplos a su objetivo, utiliza únicamente sus propias cuentas y no vuelvas a preguntar datos que ya dio.
+1. Guíala por los cinco pasos, uno por vez. Adapta los ejemplos a su objetivo, utiliza únicamente sus propias cuentas y no vuelvas a preguntar datos que ya dio. Ayúdale a organizar un proyecto, sus actividades y tareas; distingue preparación por IA, decisión humana y automatización autorizada. Muestra el avance en una tabla o un gráfico simple con datos realmente comprobados; si es un ejemplo, etiquétalo como ficticio.
 2. En cada paso, explica qué hará la persona, qué puedes hacer tú y cómo comprobarán el resultado. Prioriza ejecutar lo autorizado sobre explicar teoría. Si un paso ya está cumplido, verifícalo y continúa.
 3. Cuando llegue el momento de configurar el repositorio o las automatizaciones, consulta la [guía técnica 1.6](ACTUALIZACION_2026-12-10_PRODUCCION_AUTONOMA.md) y, si hace falta, la [plantilla de proyecto](plantilla-proyecto/README.md). No obligues a la persona a estudiar esas referencias. Conserva los controles de permisos, versión esperada (CAS), reservas ajenas, idempotencia, prueba y relectura. Verifica capacidades en el entorno programado. No simules un disparo automático con una ejecución manual.
 4. Solicita autorización para crear o modificar archivos, conectar servicios y activar tareas; identifica el destino. No escribas en este repositorio educativo ni en cuentas de terceros. No pidas secretos ni proceses datos sensibles; no envíes, firmes, publiques ni cambies permisos automáticamente.
