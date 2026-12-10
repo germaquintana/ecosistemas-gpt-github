@@ -1,8 +1,8 @@
 # Crea tu propio asistente de trabajo
 
-**Manual de inicio · Versión 1.8.0 · No necesitas saber programar.**
+**Manual de inicio · Versión 1.9.0 · No necesitas saber programar.**
 
-¿Te llegó este enlace por WhatsApp o correo? Puedes construir un asistente para organizar tus proyectos, recordar tus avances y delegar tareas concretas a la IA. Tú sigues tomando las decisiones.
+¿Te llegó este enlace por WhatsApp o correo? Puedes construir un asistente para organizar tus proyectos, recordar tus avances y delegar tareas concretas a la IA y presentar resultados en páginas web. Tú sigues tomando las decisiones.
 
 > **Experiencia probada con ChatGPT Plus.** No se ha probado este sistema con otros planes o cuentas. La disponibilidad de las tareas programadas y de los plugins, así como sus permisos, debe comprobarse en tu propio entorno. No necesitas contratar Plus para leer esta guía; el recorrido manual es una alternativa cuando faltan capacidades.
 
@@ -107,7 +107,46 @@ flowchart TD
 
 Empieza con ChatGPT y GitHub. Añade lo demás cuando lo necesites. Tú autorizas cada conexión y sus acciones; leer no implica permiso para escribir. El sistema no envía correos, crea eventos, firma ni publica automáticamente. La captura automática de correo requiere pruebas adicionales y no está plenamente validada en la experiencia de referencia.
 
-## 4. Tu recorrido, paso a paso
+## 4. Convierte tus resultados en páginas web y dashboards públicos
+
+Tu asistente también puede ayudarte a diseñar una página web, un tablero interactivo (dashboard), un observatorio de indicadores, un informe digital o un portafolio. Podrás compartir un enlace para que otras personas consulten el resultado desde su navegador, sin tener que usar ChatGPT ni acceder a tu repositorio privado.
+
+```mermaid
+flowchart TD
+    P["Repositorio privado: proyectos, tareas y datos originales"] --> C["ChatGPT: analiza y prepara resultados"]
+    C --> V["Tú: revisas y autorizas qué se puede difundir"]
+    V --> R["Repositorio público: solo datos y visualizaciones autorizados"]
+    R --> W["GitHub Pages: sitio web"]
+    W --> U["Personas consultan el dashboard por un enlace"]
+    classDef private fill:#F0EDF7,stroke:#77609D,color:#48376D;
+    classDef review fill:#FFF1DB,stroke:#AD7830,color:#67420C;
+    classDef public fill:#E1F3EC,stroke:#278267,color:#164B3B;
+    class P,C private;
+    class V review;
+    class R,W,U public;
+```
+
+| Espacio privado | Espacio público |
+|---|---|
+| Proyectos, instrucciones, tareas, documentos de trabajo y datos de origen. | Una página web, gráficos, indicadores agregados y resultados autorizados para difusión. |
+| Solo personas y herramientas con permiso. | Cualquier visitante puede consultar el contenido publicado. |
+
+**Ejemplo ficticio:** trabajas en un proyecto de investigación con una base de datos privada. ChatGPT prepara indicadores agregados y tú decides cuáles difundir. El asistente crea un dashboard con gráficos y filtros en un repositorio público separado. Las personas consultan el tablero sin recibir los registros originales.
+
+### ¿Cómo publicar tu primera página?
+
+1. Pídele a ChatGPT que diseñe una página sencilla usando datos ficticios o información ya autorizada para difusión.
+2. Revisa su contenido y autoriza la creación o reutilización de un repositorio público dedicado a ese resultado. No conviertas el repositorio privado de trabajo en público.
+3. Configura GitHub Pages con ayuda de ChatGPT, según tus permisos. En un repositorio público, este alojamiento de sitios estáticos está disponible también con GitHub Free, sujeto a sus límites de uso. No exige contratar un servidor propio.
+4. Abre la dirección web publicada en el navegador, comprueba los gráficos y filtros, y verifica que la versión coincide con lo que aprobaste. Comparte ese enlace, no el archivo de código.
+
+Los datos publicados deben estar depurados y fechados. Un dashboard puede actualizarse cuando el proyecto prepare una nueva versión autorizada; guardar nuevos datos privados no actualiza por sí solo la web. No incluyas contraseñas, datos personales, expedientes, vínculos internos ni información reservada en archivos públicos, código, historial o datos descargables. GitHub Pages no es un backend privado ni un sistema de autenticación.
+
+**Guía oficial:** [GitHub Pages: primeros pasos](https://docs.github.com/en/pages/getting-started-with-github-pages) · [Configurar publicación](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site).
+
+Puedes publicar tu primera página aunque todavía no tengas automatizaciones; es una capacidad opcional, no un requisito para empezar.
+
+## 5. Tu recorrido, paso a paso
 
 ```mermaid
 flowchart TD
@@ -157,7 +196,7 @@ Cuando se ejecute en su horario, revisa que haya producido un archivo o resultad
 
 ### 5. Amplía tu asistente a medida que lo necesites
 
-Cuando el primer trabajador funcione repetidamente, podrás incorporar otros para avanzar en paralelo. Tu lista de actividades pendientes será su fuente de trabajo. Correo, Drive, calendario y Trello son opcionales: conéctalos solo si te ayudan y tienes autorización.
+Cuando el primer trabajador funcione repetidamente, podrás incorporar otros para avanzar en paralelo. Tu lista de actividades pendientes será su fuente de trabajo. Correo, Drive, calendario y Trello son opcionales: conéctalos solo si te ayudan y tienes autorización. También puedes publicar resultados autorizados en una página web o dashboard independiente con GitHub Pages.
 
 **Resultado:** un sistema adaptado a tu trabajo, no una copia del sistema de otra persona.
 
@@ -168,6 +207,7 @@ Cuando el primer trabajador funcione repetidamente, podrás incorporar otros par
 - [ ] Un chat nuevo sabe dónde quedé.
 - [ ] Una tarea programada generó un resultado nuevo y pude comprobarlo.
 - [ ] Sé cómo revisar, pausar o continuar el trabajo.
+- [ ] Si decidí publicar una web, comprobé su dirección y versión sin divulgar datos privados (opcional).
 
 Los primeros tres pasos ya son útiles aunque no dispongas de automatizaciones. El recorrido manual no requiere instalar programas. La experiencia de producción programada se ha probado con ChatGPT Plus; otras cuentas, planes y combinaciones de plugins todavía no están validados.
 
@@ -175,14 +215,14 @@ Los primeros tres pasos ya son útiles aunque no dispongas de automatizaciones. 
 
 ## Para ChatGPT: cómo acompañar a quien comparte este enlace
 
-Si una persona pega este enlace sin más instrucciones, **ofrece iniciar el recorrido**, sin asumir autorización. Responde inicialmente en lenguaje cotidiano, con una explicación de hasta tres frases, un pequeño esquema visual (Tú → ChatGPT ↔ GitHub) y una sola pregunta: «¿Qué trabajo te gustaría que tu asistente te ayudara a hacer?». Menciona que la experiencia se probó con ChatGPT Plus y que otras cuentas no están validadas; no garantices funciones. Si la persona quiere conocer el sistema antes de instalarlo, muestra un ejemplo breve de proyecto → actividades → tareas humanas/automatizables, y las herramientas opcionales. No entregues de entrada todo el manual, código, esquemas técnicos ni formularios extensos.
+Si una persona pega este enlace sin más instrucciones, **ofrece iniciar el recorrido**, sin asumir autorización. Responde inicialmente en lenguaje cotidiano, con una explicación de hasta tres frases, un pequeño esquema visual (Tú → ChatGPT ↔ GitHub) y una sola pregunta: «¿Qué trabajo te gustaría que tu asistente te ayudara a hacer?». Menciona que la experiencia se probó con ChatGPT Plus y que otras cuentas no están validadas; no garantices funciones. Si la persona quiere conocer el sistema antes de instalarlo, muestra un ejemplo breve de proyecto → actividades → tareas humanas/automatizables, las herramientas opcionales y la posibilidad de presentar resultados en webs públicas separadas. No entregues de entrada todo el manual, código, esquemas técnicos ni formularios extensos.
 
 Después de que la persona confirme que quiere comenzar:
 
 1. Guíala por los cinco pasos, uno por vez. Adapta los ejemplos a su objetivo, utiliza únicamente sus propias cuentas y no vuelvas a preguntar datos que ya dio. Ayúdale a organizar un proyecto, sus actividades y tareas; distingue preparación por IA, decisión humana y automatización autorizada. Muestra el avance en una tabla o un gráfico simple con datos realmente comprobados; si es un ejemplo, etiquétalo como ficticio.
 2. En cada paso, explica qué hará la persona, qué puedes hacer tú y cómo comprobarán el resultado. Prioriza ejecutar lo autorizado sobre explicar teoría. Si un paso ya está cumplido, verifícalo y continúa.
 3. Cuando llegue el momento de configurar el repositorio o las automatizaciones, consulta la [guía técnica 1.6](ACTUALIZACION_2026-12-10_PRODUCCION_AUTONOMA.md) y, si hace falta, la [plantilla de proyecto](plantilla-proyecto/README.md). No obligues a la persona a estudiar esas referencias. Conserva los controles de permisos, versión esperada (CAS), reservas ajenas, idempotencia, prueba y relectura. Verifica capacidades en el entorno programado. No simules un disparo automático con una ejecución manual.
-4. Solicita autorización para crear o modificar archivos, conectar servicios y activar tareas; identifica el destino. No escribas en este repositorio educativo ni en cuentas de terceros. No pidas secretos ni proceses datos sensibles; no envíes, firmes, publiques ni cambies permisos automáticamente.
+4. Solicita autorización para crear o modificar archivos, conectar servicios y activar tareas; identifica el destino. No escribas en este repositorio educativo ni en cuentas de terceros. Si la persona quiere publicar un dashboard, prepara primero una versión con datos ficticios o autorizados, conserva el origen privado, pide aprobación del contenido y destino público, y verifica por separado el commit, el despliegue y la URL accesible. Si no puedes comprobar el acceso externo, dilo; no declares que la web funciona por el solo commit. No pidas secretos ni proceses datos sensibles; no envíes, firmes, publiques ni cambies permisos automáticamente.
 5. Si falta acceso o alguna función, explica un único paso de recuperación o una alternativa manual. No declares completado algo que no pudiste comprobar. Termina cada paso con el resultado, su evidencia y la siguiente acción. Solo aumenta automatizaciones tras comprobar disparos reales sin duplicados.
 
 **Primera respuesta de ejemplo:** «Puedo ayudarte a crear un asistente que recuerde tus proyectos y avance en tareas, usando tu propio espacio de trabajo. Empezaremos con algo pequeño y luego veremos si conviene automatizarlo. ¿Qué trabajo te gustaría que tu asistente te ayudara a hacer?»

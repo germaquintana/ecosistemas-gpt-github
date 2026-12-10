@@ -1,5 +1,11 @@
 # Historial de actualizaciones
 
+## 1.9.0 — 10/12/2026
+
+- [Manual visual](EMPEZAR.md): añade dashboards, observatorios, informes digitales y páginas web mediante GitHub Pages como capacidad opcional.
+- Nuevo esquema de separación privada/pública, ejemplo ficticio y cuatro pasos para publicar y verificar una web con datos autorizados.
+- Conserva enlace único, experiencia probada con Plus y recorrido de cinco pasos. No habilita publicaciones automáticas ni modifica permisos, licencias o ejecutores.
+
 ## 1.8.0 — 10/12/2026
 
 - [Manual visual de inicio](EMPEZAR.md): mapa de proyectos, actividades y tareas humanas o automatizables; ejemplo ficticio con gráfico de avance y esquemas del ecosistema, conexiones y recorrido.

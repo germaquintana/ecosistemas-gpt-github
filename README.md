@@ -2,7 +2,7 @@
 
 **Aprende a organizar proyectos con un asistente de IA, GitHub y herramientas complementarias, de forma segura, verificable y adaptable.**
 
-> Guía educativa de adopción voluntaria, versión 1.8 (actualización 10-12-2026). **Leer esta página no instala nada, no conecta cuentas ni concede permisos.** No es una política oficial de una institución, de OpenAI ni de GitHub.
+> Guía educativa de adopción voluntaria, versión 1.9 (actualización 10-12-2026). **Leer esta página no instala nada, no conecta cuentas ni concede permisos.** No es una política oficial de una institución, de OpenAI ni de GitHub.
 
 ## ¿Te llegó este enlace? Empieza aquí
 
@@ -13,6 +13,8 @@ Pega el enlace del manual en tu ChatGPT y dile: «Ayúdame a montar mi propio si
 ### Qué puedes hacer con tu asistente
 
 Organizar proyectos, actividades y tareas; separar lo humano de lo automatizable; recuperar avances entre conversaciones y preparar documentos, tablas e indicadores. El [manual visual](EMPEZAR.md) presenta el mapa de trabajo, un gráfico de avance ficticio y cómo conectar GitHub, Drive, Gmail, Calendar y Trello de forma opcional.
+
+También puedes crear **dashboards, observatorios, informes digitales y páginas web públicas con GitHub Pages**, manteniendo separado el repositorio privado de trabajo y publicando solo resultados autorizados. El [manual visual](EMPEZAR.md#4-convierte-tus-resultados-en-páginas-web-y-dashboards-públicos) explica cómo hacerlo sin contratar un servidor propio.
 
 **Experiencia probada con ChatGPT Plus.** Otros planes y cuentas no se han probado. Cada usuario verifica sus capacidades y permisos; no hay instalación automática.
 
