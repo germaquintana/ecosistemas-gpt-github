@@ -28,3 +28,8 @@ Evita automatizar controles innecesarios cada pocos minutos: mide si realmente p
 **Aceptación:** documentar → configurar → probar un evento real → repetir sin duplicar → verificar el resultado y estado. Hasta entonces, el correcto es «configurado, prueba pendiente».
 
 [Guía y prompt de adaptación para colegas](../ACTUALIZACION_2026-11-13.md).
+
+
+## Actualización 1.6 — producción programada verificable
+
+[Patrón de un ejecutor y cola privada con aceptación](../ACTUALIZACION_2026-12-10_PRODUCCION_AUTONOMA.md). Distinguir disponibilidad, producción persistida, pruebas ejecutadas, integración y utilidad. Escalar solo tras demostrar disparos genuinos, rechazo de versiones antiguas y ausencia de duplicados. Separar la captura de correo; PREPARE sin PERSIST y VERIFY no acredita producción.

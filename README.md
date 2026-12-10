@@ -2,7 +2,11 @@
 
 **Aprende a organizar proyectos con un asistente de IA, GitHub y herramientas complementarias, de forma segura, verificable y adaptable.**
 
-> Guía educativa de adopción voluntaria, versión 1.5 (actualización 03-12-2026). **Leer esta página no instala nada, no conecta cuentas ni concede permisos.** No es una política oficial de una institución, de OpenAI ni de GitHub.
+> Guía educativa de adopción voluntaria, versión 1.6 (actualización 10-12-2026). **Leer esta página no instala nada, no conecta cuentas ni concede permisos.** No es una política oficial de una institución, de OpenAI ni de GitHub.
+
+## Versión 1.6 — 10/12/2026: producción autónoma verificable
+
+[**Configurar mis ejecutores programados**](ACTUALIZACION_2026-12-10_PRODUCCION_AUTONOMA.md) — patrón mínimo viable de cola privada, una unidad por disparo, CAS, readback y QA. Incluye plantilla ficticia, mensaje de instalación y prompt de producción, horarios escalonados y carril de correo opcional. Se observó producción genuina de cuatro trabajadores; no implica fiabilidad general ni integración de correo validada. Comienza con uno y amplía solo tras pruebas en tu entorno.
 
 ## Empieza tu primer proyecto con un asistente
 

@@ -1,5 +1,12 @@
 # Historial de actualizaciones
 
+## 1.6.0 — 10/12/2026
+
+- [Producción autónoma verificable](ACTUALIZACION_2026-12-10_PRODUCCION_AUTONOMA.md): cola de preparaciones, dos unidades ficticias, prompt instalador y lanzador portable, control CAS, readback y evaluación por evidencia.
+- Configuración gradual de un productor a cuatro productores, con carril opcional de correo separado; no se comparte un adaptador privado ni se instala nada automáticamente.
+- Observación de referencia acotada: cinco entregables persistidos en cinco disparos productivos; cuatro trabajadores participantes. Calidad funcional integral, captura de correo e integración siguen sujetas a validación.
+- No se alteran permisos, licencias, automatizaciones ni proyectos de terceros.
+
 ## 1.5.0 — 03/12/2026
 
 - [Inicio guiado del asistente personal y profesional](INICIAR_MI_ASISTENTE.md) para realizar una primera práctica en una cuenta propia.

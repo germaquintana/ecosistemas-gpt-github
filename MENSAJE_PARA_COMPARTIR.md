@@ -24,6 +24,12 @@ Envíale este mensaje (por WhatsApp, correo o cualquier medio; no se envía auto
 4. ChatGPT crea o adapta instrucciones, estado, tareas y bitácora cuando tenga las herramientas y permisos necesarios, y verifica cada escritura.
 5. Los complementos como Drive, correo, calendario y automatizaciones se consideran **después**, según necesidades y autorizaciones.
 
+## Si quiere automatizar trabajo con su propio asistente
+
+Comparte [**Producción autónoma verificable — guía 1.6**](ACTUALIZACION_2026-12-10_PRODUCCION_AUTONOMA.md). Incluye mensajes copiables para adaptar su repositorio privado y probar un ejecutor programado con datos ficticios. Los demás ejecutores y el correo son opcionales, sujetos a validación y autorización. No se necesita acceso a las cuentas del autor.
+
+> Quiero adaptar a mi propio sistema la guía 1.6 de producción autónoma: https://github.com/germaquintana/ecosistemas-gpt-github/blob/main/ACTUALIZACION_2026-12-10_PRODUCCION_AUTONOMA.md . Léela y ayúdame a realizar la prueba inicial con un ejecutor y dos operaciones ficticias, utilizando mis propias cuentas, previa autorización de cada cambio.
+
 ## Si tu colega ya tiene un ecosistema
 
 No hace falta instalar uno nuevo. Comparte la [actualización 13/11/2026](ACTUALIZACION_2026-11-13.md): contiene criterios de interacción humana simple, continuidad de trabajo y una instrucción lista para que ChatGPT revise y actualice **su propio sistema**, con permisos y pruebas. No modifica automáticamente ninguna cuenta.
