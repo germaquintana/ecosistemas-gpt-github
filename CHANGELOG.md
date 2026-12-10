@@ -1,5 +1,11 @@
 # Historial de actualizaciones
 
+## 1.7.0 — 10/12/2026
+
+- [Manual de inicio](EMPEZAR.md): una entrada principal para recibir por WhatsApp/correo y pegar en ChatGPT, con cinco pasos cotidianos e instrucciones pedagógicas para el asistente.
+- Empieza por el objetivo y una primera tarea, conserva una vía manual, comprueba continuidad entre chats y prueba una sola automatización antes de escalar.
+- Preserva la configuración técnica 1.6 como referencia; sin cambios a permisos, licencias, ejecutores o proyectos de terceros.
+
 ## 1.6.0 — 10/12/2026
 
 - [Producción autónoma verificable](ACTUALIZACION_2026-12-10_PRODUCCION_AUTONOMA.md): cola de preparaciones, dos unidades ficticias, prompt instalador y lanzador portable, control CAS, readback y evaluación por evidencia.

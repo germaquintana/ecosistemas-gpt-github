@@ -2,9 +2,9 @@
   "schema_version": 1,
   "project": "ecosistemas-gpt-github",
   "release": {
-    "version": "1.6.0",
+    "version": "1.7.0",
     "published_on": "2026-12-10",
-    "title": "Producción autónoma verificable con cola privada y ejecutores",
+    "title": "Manual de inicio guiado para montar tu propio asistente",
     "status": "publicado",
     "breaking_change": false,
     "review_required": true
@@ -12,7 +12,7 @@
   "documentation": {
     "readme": "README.md",
     "changelog": "CHANGELOG.md",
-    "release_notes": "ACTUALIZACION_2026-12-10_PRODUCCION_AUTONOMA.md",
+    "release_notes": "EMPEZAR.md",
     "continuous_improvement": "docs/MEJORA_CONTINUA_SEMANAL.md"
   },
   "consumer_guidance": {

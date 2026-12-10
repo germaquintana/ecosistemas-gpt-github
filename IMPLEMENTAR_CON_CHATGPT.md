@@ -1,5 +1,7 @@
 # Implementar mi propio ecosistema con ChatGPT
 
+> **Si estás comenzando:** usa el [manual de inicio de la versión 1.7](EMPEZAR.md). Es la entrada recomendada para pegar en ChatGPT. Esta página conserva las instrucciones detalladas para consultarlas cuando sean necesarias.
+
 **Este es el enlace que debes pasar a tu ChatGPT para comenzar a implementar tu propio sistema de trabajo:**
 
 https://github.com/germaquintana/ecosistemas-gpt-github/blob/main/IMPLEMENTAR_CON_CHATGPT.md

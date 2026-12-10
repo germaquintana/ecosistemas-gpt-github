@@ -1,5 +1,7 @@
 # Producción autónoma con ChatGPT + GitHub — guía 1.6.0
 
+> **Si estás comenzando:** usa el [manual de inicio de la versión 1.7](EMPEZAR.md). Es la entrada recomendada para pegar en ChatGPT. Esta página conserva las instrucciones detalladas para consultarlas cuando sean necesarias.
+
 **10 de diciembre de 2026 · Adopción voluntaria.** Esta guía describe una configuración reutilizable, no una instalación automática ni una garantía de disponibilidad de herramientas. No requiere servidores propios, instalaciones locales ni un nuevo repositorio si ya existe uno adecuado. La capacidad de programar tareas, leer y escribir en GitHub, y usar correo depende de tu cuenta, permisos y entorno de ejecución; compruébala en el contexto programado, no solo en el chat manual.
 
 ## 1. Qué aprendimos y qué está demostrado

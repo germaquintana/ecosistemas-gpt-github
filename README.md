@@ -2,9 +2,15 @@
 
 **Aprende a organizar proyectos con un asistente de IA, GitHub y herramientas complementarias, de forma segura, verificable y adaptable.**
 
-> Guía educativa de adopción voluntaria, versión 1.6 (actualización 10-12-2026). **Leer esta página no instala nada, no conecta cuentas ni concede permisos.** No es una política oficial de una institución, de OpenAI ni de GitHub.
+> Guía educativa de adopción voluntaria, versión 1.7 (actualización 10-12-2026). **Leer esta página no instala nada, no conecta cuentas ni concede permisos.** No es una política oficial de una institución, de OpenAI ni de GitHub.
 
-## Versión 1.6 — 10/12/2026: producción autónoma verificable
+## ¿Te llegó este enlace? Empieza aquí
+
+[**Crea tu propio asistente de trabajo — manual de inicio**](EMPEZAR.md)
+
+Pega el enlace del manual en tu ChatGPT y dile: «Ayúdame a montar mi propio sistema de trabajo siguiendo este manual». Te acompañará desde tu primera tarea hasta una automatización comprobada, paso a paso. No necesitas saber programar ni leer todas las guías. Tú autorizas cada cambio.
+
+## Versión 1.6 — referencia técnica: producción autónoma verificable
 
 [**Configurar mis ejecutores programados**](ACTUALIZACION_2026-12-10_PRODUCCION_AUTONOMA.md) — patrón mínimo viable de cola privada, una unidad por disparo, CAS, readback y QA. Incluye plantilla ficticia, mensaje de instalación y prompt de producción, horarios escalonados y carril de correo opcional. Se observó producción genuina de cuatro trabajadores; no implica fiabilidad general ni integración de correo validada. Comienza con uno y amplía solo tras pruebas en tu entorno.
 
@@ -47,7 +53,7 @@ La [actualización metodológica del 13 de noviembre](ACTUALIZACION_2026-11-13.m
 
 > Abrir GitHub no instala ni ejecuta nada. El colega debe **pegar un mensaje de instrucción en su ChatGPT** y autorizar el acceso y las escrituras en su propio entorno. No se utilizan las cuentas del autor de esta guía.
 
-**Enlace directo para enviar a un colega:** [IMPLEMENTAR_CON_CHATGPT.md](IMPLEMENTAR_CON_CHATGPT.md)
+**Enlace directo para enviar a un colega:** [Manual de inicio](EMPEZAR.md). La guía de implementación detallada queda como referencia del asistente.
 
 ## ¿Te compartieron este repositorio? Comienza aquí
 
@@ -55,7 +61,7 @@ La [actualización metodológica del 13 de noviembre](ACTUALIZACION_2026-11-13.m
 
 ### ¿Quieres compartir esto con otra persona?
 
-Envía el enlace [**Mensaje para compartir**](MENSAJE_PARA_COMPARTIR.md), o directamente el URL de este repositorio. Para obtener una **respuesta esquemática en ChatGPT** —arquitectura, prácticas, configuraciones recomendadas, componentes opcionales, riesgos y pasos de adopción— tu colega debe abrir [**PROMPT_PARA_CHATGPT.md**](PROMPT_PARA_CHATGPT.md), copiar el texto y pegarlo en su propia conversación de ChatGPT. El enlace por sí solo no ejecuta un asistente ni instala prácticas.
+Envía el [**manual de inicio**](EMPEZAR.md), o el [mensaje para compartir](MENSAJE_PARA_COMPARTIR.md). Para obtener una **respuesta esquemática en ChatGPT** —arquitectura, prácticas, configuraciones recomendadas, componentes opcionales, riesgos y pasos de adopción— tu colega debe abrir [**PROMPT_PARA_CHATGPT.md**](PROMPT_PARA_CHATGPT.md), copiar el texto y pegarlo en su propia conversación de ChatGPT. El enlace por sí solo no ejecuta un asistente ni instala prácticas.
 
 ### Arquitectura en una mirada
 
